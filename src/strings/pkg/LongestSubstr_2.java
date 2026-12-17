@@ -19,11 +19,10 @@ public class LongestSubstr_2 {
             }
 
             mapData.put(rightChar, right);
-            maxLength = Math.max(right - left + 1, maxLength);
+            maxLength = Math.max(maxLength, right - left + 1);
         }
         return maxLength;
     }
-
 
 
     public static void main(String[] args) {
