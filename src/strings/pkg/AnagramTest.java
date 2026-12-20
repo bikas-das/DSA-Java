@@ -14,11 +14,11 @@ public class AnagramTest {
         Arrays.fill(arr, 0);
 
         for (Character ch : s1.toCharArray()) {
-            arr[ch - "a".charAt(0)]++;
+            arr[ch - 'a']++;
         }
 
         for (Character ch : s2.toCharArray()) {
-            arr[ch - "a".charAt(0)]--;
+            arr[ch - 'a']--;
         }
 
         for (int data : arr){

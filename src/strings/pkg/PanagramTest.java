@@ -15,9 +15,9 @@ public class PanagramTest {
         for (Character ch : s1.toCharArray()) {
 
             if (ch >= 'a' && ch <= 'z') {
-                arr[ch - "a".charAt(0)] = true;
+                arr[ch - 'a'] = true;
             } else {
-                arr[ch - "A".charAt(0)] = true;
+                arr[ch - 'A'] = true;
             }
         }
 
@@ -33,6 +33,12 @@ public class PanagramTest {
 
         var res = isPanagram("The quick brown fox jumps over the lazy dog");
         System.out.println(res);
+
+        var res2 = isPanagram("the lazy dog");
+        System.out.println(res2);
+
+        var res3 = isPanagram("AbcdefghijklmNopqrstuvwxyZ");
+        System.out.println(res3);
 
     }
 }
