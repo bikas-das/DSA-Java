@@ -2,6 +2,7 @@ package strings.pkg;
 
 public class RemoveDuplicate {
 
+
     private static String removeDupChars(String str) {
 
         if (str == null || str.isEmpty()) return str;
@@ -17,7 +18,6 @@ public class RemoveDuplicate {
             }
         }
 
-
         return builder.toString();
     }
 
@@ -28,5 +28,8 @@ public class RemoveDuplicate {
 
         var res2 = removeDupChars("applesels");
         System.out.println(res2);
+
+        var res3 = removeDupChars("aim");
+        System.out.println(res3);
     }
 }
