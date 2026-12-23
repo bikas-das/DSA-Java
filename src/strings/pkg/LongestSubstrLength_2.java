@@ -3,7 +3,7 @@ package strings.pkg;
 import java.util.HashMap;
 import java.util.Map;
 
-public class LongestSubstr_2 {
+public class LongestSubstrLength_2 {
 
     public static int lengthOfLongestSubstring(String s) {
         int maxLength = 0;

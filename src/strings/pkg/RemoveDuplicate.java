@@ -7,13 +7,14 @@ public class RemoveDuplicate {
 
         if (str == null || str.isEmpty()) return str;
 
-        boolean[] seen = new boolean[256];
+//      boolean[] seen = new boolean[256];
+        boolean[] seen = new boolean[26];
         StringBuilder builder = new StringBuilder();
 
         for (int i = 0; i < str.length(); i++) {
             char ch = str.charAt(i);
-            if (!seen[ch]) {
-                seen[ch] = true;
+            if (!seen[ch - 'a']) {
+                seen[ch - 'a'] = true;
                 builder.append(ch);
             }
         }

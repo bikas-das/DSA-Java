@@ -8,7 +8,7 @@ package strings.pkg;
 import java.util.HashSet;
 import java.util.Set;
 
-public class LongestSubstr_1 {
+public class LongestSubstrLength_1 {
 
 
     public static int lengthOfLongestSubstring(String s) {
