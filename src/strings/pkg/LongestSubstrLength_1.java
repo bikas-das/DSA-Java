@@ -31,7 +31,6 @@ public class LongestSubstrLength_1 {
                 charData.remove(leftChar);
                 left++;
             }
-
         }
 
         return maxLength;

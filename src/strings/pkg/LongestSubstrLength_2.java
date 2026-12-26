@@ -14,7 +14,6 @@ public class LongestSubstrLength_2 {
             char rightChar = s.charAt(right);
 
             if (mapData.containsKey(rightChar)) {
-
                 left = Math.max(left, mapData.get(rightChar) + 1);
             }
 
